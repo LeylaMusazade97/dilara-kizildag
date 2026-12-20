@@ -57,8 +57,8 @@ export const metadata: Metadata = {
     images: ["/art/responsive/dilara-portrait-1024.webp"],
   },
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: "/favicon.svg?v=portrait-1",
+    shortcut: "/favicon.svg?v=portrait-1",
   },
 };
 
