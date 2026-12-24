@@ -1,4 +1,4 @@
-import ContactButton from "../ContactButton";
+import ContactButton, { FloatingContact } from "../ContactButton";
 import SeriesGallery from "./series-gallery";
 import GalleryWall from "./gallery-wall";
 import { LanguageSwitcher, languageFrom, localHref, type PageSearchParams } from "../language";
@@ -22,7 +22,7 @@ export default async function GalleryPage({searchParams}:{searchParams:PageSearc
       <section className="gallery-hero" aria-labelledby="gallery-title">
         <nav className="gallery-nav" aria-label="Ana navigasyon">
           <LanguageSwitcher language={language} path={galleryHref(selectedSeries, "tr")}/><a href={localHref("/",language)}>{en?"Home":"Ana Sayfa"}</a><a href={localHref("/gallery",language)} aria-current="page">{en?"Gallery":"Galeri"}</a><a href={localHref("/about",language)}>{en?"About":"Hakkında"}</a>
-        <a href="https://asilyolculukgeridonmek.wordpress.com/" target="_blank" rel="noopener noreferrer">Blog</a></nav>
+        <a href="https://asilyolculukgeridonmek.wordpress.com/" target="_blank" rel="noopener noreferrer">Blog</a><ContactButton language={language} placement="header" /></nav>
 
         <h1 className="sr-only" id="gallery-title">Galeri</h1>
         <GalleryWall language={language} />
@@ -40,6 +40,7 @@ export default async function GalleryPage({searchParams}:{searchParams:PageSearc
         </div>
         <div className="footer-base"><span>{en?"Dilara Kizildag":"Dilara Kızıldağ"}</span><span>© 2026</span></div>
       </footer>
+      <FloatingContact language={language} />
     </main>
   );
 }

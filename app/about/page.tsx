@@ -1,4 +1,4 @@
-import ContactButton from "../ContactButton";
+import ContactButton, { FloatingContact } from "../ContactButton";
 import EditorialSection from "../EditorialSection";
 import ResponsiveArtwork from "../ResponsiveArtwork";
 import { LanguageSwitcher, languageFrom, localHref, type PageSearchParams } from "../language";
@@ -91,7 +91,7 @@ export default async function AboutPage({searchParams}:{searchParams:PageSearchP
       <section className="about-intro" aria-labelledby="about-title">
         <nav className="about-nav" aria-label="Ana navigasyon">
           <LanguageSwitcher language={language} path="/about" /><a href={localHref("/",language)}>{en?"Home":"Ana Sayfa"}</a><a href={localHref("/gallery",language)}>{en?"Gallery":"Galeri"}</a><a href={localHref("/about",language)} aria-current="page">{en?"About":"Hakkında"}</a>
-        <a href="https://asilyolculukgeridonmek.wordpress.com/" target="_blank" rel="noopener noreferrer">Blog</a></nav>
+        <a href="https://asilyolculukgeridonmek.wordpress.com/" target="_blank" rel="noopener noreferrer">Blog</a><ContactButton language={language} placement="header" /></nav>
 
         <div className="about-layout">
           <p className="about-section-label">{en?"Biography":"Biyografi"}</p>
@@ -167,6 +167,7 @@ export default async function AboutPage({searchParams}:{searchParams:PageSearchP
         </div>
         <div className="footer-base"><span>{en?"Dilara Kizildag":"Dilara Kızıldağ"}</span><span>© 2026</span></div>
       </footer>
+      <FloatingContact language={language} />
     </main>
   );
 }
