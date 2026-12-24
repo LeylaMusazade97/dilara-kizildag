@@ -31,8 +31,7 @@ export default async function GalleryPage({searchParams}:{searchParams:PageSearc
       <SeriesGallery key={`${selectedSeries}-${language}`} language={language} activeSeries={selectedSeries} />
 
       <footer>
-        <p className="footer-call">{en?"For an exhibition, project, or collaborative idea, please get in touch.":"Bir sergi, proje ya da ortak üretim fikri için benimle iletişime geçin."}</p>
-        <ContactButton language={language} />
+        <p className="footer-call">{en?"For an exhibition, project, or collaborative idea, please get in touch.":"Bir sergi, proje ya da ortak üretim fikri için benimle iletişime geçin."}{" "}<ContactButton language={language} /></p>
         <div className="footer-info">
           <a href="mailto:dilaraartspace@gmail.com">dilaraartspace@gmail.com</a>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=%C5%9Ei%C5%9Fli%2C%20%C4%B0stanbul" target="_blank" rel="noreferrer">{en?"Şişli, Istanbul":"Şişli, İstanbul"}</a>

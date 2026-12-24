@@ -142,8 +142,7 @@ export default async function Home({ searchParams }: { searchParams: PageSearchP
       <EditorialSection language={language} />
 
       <footer>
-        <p className="footer-call">{en?homeEn.footer:"Bir sergi, proje ya da ortak üretim fikri için benimle iletişime geçin."}</p>
-        <ContactButton language={language} />
+        <p className="footer-call">{en?homeEn.footer:"Bir sergi, proje ya da ortak üretim fikri için benimle iletişime geçin."}{" "}<ContactButton language={language} /></p>
         <div className="footer-info"><a href="mailto:dilaraartspace@gmail.com">dilaraartspace@gmail.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%C5%9Ei%C5%9Fli%2C%20%C4%B0stanbul" target="_blank" rel="noreferrer">{en?homeEn.location:"Şişli, İstanbul"}</a><a href="https://www.instagram.com/regresart/" target="_blank" rel="noreferrer">@regresart</a></div>
         <div className="footer-base"><span>{en?"Dilara Kizildag":"Dilara Kızıldağ"}</span><span>© 2026</span></div>
       </footer>

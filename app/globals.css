@@ -3095,3 +3095,7 @@ nav a[aria-current="page"]:after {
 @media (prefers-reduced-motion: reduce) {
   .contact-cta-marker::before, .contact-cta-marker svg, .contact-cta-label, .contact-cta-hover-label { transition: none; }
 }
+
+/* The final contact action follows the invitation inline, not on a separate row. */
+.footer-call .contact-cta--footer { vertical-align: middle; margin-inline-start: 12px; }
+@media (max-width: 900px) { .footer-call .contact-cta--footer { margin-inline-start: 8px; } }
