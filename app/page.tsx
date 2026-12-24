@@ -1,3 +1,4 @@
+import ContactButton from "./ContactButton";
 import EditorialSection from "./EditorialSection";
 import MotionRegion from "./MotionRegion";
 import ResponsiveArtwork from "./ResponsiveArtwork";
@@ -64,7 +65,10 @@ export default async function Home({ searchParams }: { searchParams: PageSearchP
         <div className="hero-copy">
           <nav aria-label={en?"Main navigation":"Ana navigasyon"}><LanguageSwitcher language={language} path="/" /><a href={localHref("/#ana-sayfa",language)} aria-current="page">{en?homeEn.nav[0]:"Ana Sayfa"}</a><a href={localHref("/gallery",language)}>{en?homeEn.nav[1]:"Galeri"}</a><a href={localHref("/about",language)}>{en?homeEn.nav[2]:"Hakkında"}</a><a href="https://asilyolculukgeridonmek.wordpress.com/" target="_blank" rel="noopener noreferrer">Blog</a></nav>
           <div className="hero-title"><h1>{en?<>DILARA<br />KIZILDAG</>:<>DİLARA<br />KIZILDAĞ</>}</h1><p className="eyebrow">{en?homeEn.artist:"Ressam"}</p></div>
-          <p className="hero-quote">{en?homeEn.quote:"“Anı durdurmak için değil, onunla yeniden buluşmak için resmediyorum.”"}</p>
+          <div className="hero-contact-group">
+            <p className="hero-quote">{en?homeEn.quote:"“Anı durdurmak için değil, onunla yeniden buluşmak için resmediyorum.”"}</p>
+            <ContactButton language={language} />
+          </div>
         </div>
       </section>
 
@@ -142,6 +146,7 @@ export default async function Home({ searchParams }: { searchParams: PageSearchP
 
       <footer>
         <p className="footer-call">{en?homeEn.footer:"Bir sergi, proje ya da ortak üretim fikri için benimle iletişime geçin."}</p>
+        <ContactButton language={language} />
         <div className="footer-info"><a href="mailto:dilaraartspace@gmail.com">dilaraartspace@gmail.com</a><a href="https://www.google.com/maps/search/?api=1&amp;query=%C5%9Ei%C5%9Fli%2C%20%C4%B0stanbul" target="_blank" rel="noreferrer">{en?homeEn.location:"Şişli, İstanbul"}</a><a href="https://www.instagram.com/regresart/" target="_blank" rel="noreferrer">@regresart</a></div>
         <div className="footer-base"><span>{en?"Dilara Kizildag":"Dilara Kızıldağ"}</span><span>© 2026</span></div>
       </footer>

@@ -2982,3 +2982,48 @@ nav a[aria-current="page"]:after {
     gap: 12px;
   }
 }
+
+/* Shared contact action: external email, editorial outline and inverse hover. */
+.contact-cta {
+  --contact-ink: #fffff8;
+  --contact-surface: #111111;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: flex-start;
+  justify-self: start;
+  gap: 20px;
+  width: max-content;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 10px 20px;
+  border: 1px solid var(--contact-ink);
+  border-radius: 0;
+  color: var(--contact-ink);
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: var(--type-nav, 16px);
+  line-height: 1.4;
+  font-weight: 400;
+  transition: color 250ms ease, background-color 250ms ease;
+}
+.contact-cta svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.45;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+.contact-cta:is(:hover, :focus-visible) {
+  color: var(--contact-surface);
+  background-color: var(--contact-ink);
+}
+.contact-cta:focus-visible { outline: 2px solid var(--contact-ink); outline-offset: 4px; }
+.about-page footer .contact-cta { --contact-ink: #111111; --contact-surface: #ffffff; }
+.hero-contact-group { display: grid; gap: 24px; align-items: start; flex: 0 0 auto; }
+@media (min-width: 901px) and (max-height: 680px) { .hero { min-height: 680px; } }
+@media (max-width: 900px) { .hero-contact-group { gap: 20px; } }
+@media (prefers-reduced-motion: reduce) { .contact-cta { transition: none; } }
