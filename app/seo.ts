@@ -3,7 +3,8 @@ import type { Language } from "./language";
 import { series, englishArtworkTitles, type AvailableSeries } from "./gallery/series-data";
 import { defaultSeries, galleryHref } from "./gallery/series-routing";
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://dilarakizildag.com").replace(/\/$/, "");
+import { siteUrl } from "./site-origin";
+export { siteUrl };
 export const siteHost = new URL(siteUrl).host;
 
 const defaultOgImage = {

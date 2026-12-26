@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const canonicalOrigin = "https://dilarakizildag.com";
+import { productionSiteUrl as canonicalOrigin } from "./app/site-origin";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,

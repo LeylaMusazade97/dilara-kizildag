@@ -57,8 +57,12 @@ export const metadata: Metadata = {
     images: ["/art/responsive/dilara-portrait-1024.webp"],
   },
   icons: {
-    icon: "/favicon.svg?v=portrait-1",
-    shortcut: "/favicon.svg?v=portrait-1",
+    icon: [
+      { url: "/favicon.png", type: "image/png", sizes: "120x120" },
+      { url: "/favicon.svg?v=portrait-1", type: "image/svg+xml", sizes: "any" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
   },
 };
 
@@ -83,7 +87,8 @@ export default async function RootLayout({
                   "@type": "WebSite",
                   "@id": `${siteUrl}/#website`,
                   name: "Dilara Kızıldağ",
-                  url: siteUrl,
+                  alternateName: ["Dilara Kizildag", "dilarakizildag.com"],
+                  url: `${siteUrl}/`,
                   inLanguage: ["tr", "en"],
                   publisher: { "@id": `${siteUrl}/#person` },
                 },
