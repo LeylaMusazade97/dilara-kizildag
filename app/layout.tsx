@@ -8,7 +8,7 @@ import "./typography.css";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   verification: {
-    google: "x17ismULxBpbmXYdYD9Cc7X_GKftmiUAHVcJSymy4pA",
+    google: ["x17ismULxBpbmXYdYD9Cc7X_GKftmiUAHVcJSymy4pA", "cxD1CTFaWtwXAzBjShP6Nn9AjZRri3Ladm-Xjb5rYQc"],
   },
   robots: {
     index: true,
